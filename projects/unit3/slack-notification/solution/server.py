@@ -259,7 +259,7 @@ async def get_workflow_status(workflow_name: Optional[str] = None) -> str:
     return json.dumps(list(workflows.values()), indent=2)
 
 
-# ===== New Module 3: Slack Integration Tools =====
+# * ===== New Module 3: Slack Integration Tools =====
 
 @mcp.tool()
 async def send_slack_notification(message: str) -> str:
@@ -303,7 +303,7 @@ async def send_slack_notification(message: str) -> str:
         return f"❌ Error sending message: {str(e)}"
 
 
-# ===== New Module 3: Slack Formatting Prompts =====
+# * ===== New Module 3: Slack Formatting Prompts =====
 
 @mcp.prompt()
 async def format_ci_failure_alert():

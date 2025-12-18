@@ -5,7 +5,7 @@ This guide provides curl-based tests so you can verify your implementation witho
 ## Prerequisites
 
 1. MCP server running: `uv run server.py`
-2. Webhook server running: `python webhook_server.py` 
+2. Webhook server running: `python webhook_server.py`
 3. Slack webhook URL set: `export SLACK_WEBHOOK_URL="https://hooks.slack.com/services/..."`
 
 ## Test 1: Direct Slack Tool Test
